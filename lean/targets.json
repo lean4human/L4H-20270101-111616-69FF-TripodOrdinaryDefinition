@@ -9,5 +9,34 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20270101-111616-69FF-TripodOrdinaryDefinition",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "df437a84ee232b10416a36037b11d4461e8a84a08aac2e7182f63bc7afff7e35",
+      "source": {
+        "revision": "c2a6914714e78326e0daa6c5a0eb5f5a18d9b57f",
+        "path": "README.md",
+        "sha256": "32b37781aa1e4b2129f969a9a816b1c66a48003217ff20e6a0280917deb9db71",
+        "authors": [
+          "George E. Andrews",
+          "Mohamed El Bachraoui"
+        ],
+        "locator": "Section 3, page 8, equation (3.1)",
+        "prior_credit": "This statement is due to George E. Andrews and Mohamed El Bachraoui."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each choice of signs, every coefficient of the ordinary signed tripod series is well defined by equation (3.1), and increasing the truncation beyond that coefficient's degree leaves it unchanged.",
+          "title": "The ordinary signed tripod series",
+          "value": "Verify the finite representation used by the coefficient statements in this signed family."
+        },
+        "zh": {
+          "statement": "对每组符号，公式（3.1）定义了普通带符号三叉分拆级数的每一项系数。将截断位置移到该项次数之后不改变系数。",
+          "title": "普通带符号三叉分拆级数",
+          "value": "核验该带符号级数的逐项定义及其有限表示。"
+        }
+      }
+    }
+  }
 }

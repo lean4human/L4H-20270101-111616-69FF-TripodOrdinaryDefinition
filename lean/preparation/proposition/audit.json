@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The leading degree is the sum of the two side indices. A constant term can come only from the index pair whose entries are both zero.",
+      "clause": "ordinary-definition",
+      "conclusion": "The ordinary signed series coefficient is unchanged by truncation above the requested degree.",
+      "definitions": "The finite coefficient extractor uses the corresponding side spacing, leading monomial weights and tower factors from the pinned displayed definition.",
+      "dependencies": "The source sum is locally finite in each degree and each omitted tower factor is a unit congruent to one at that degree.",
+      "hypotheses": "Signs lie in the two allowed integer values, and only coefficients at or below the finite cutoff are compared.",
+      "nonvacuity": "The stated sign choices can all be substituted in the integer series. The explicitly checked low-degree values give an instance of the intended domain.",
+      "quantifiers": "All eight sign tuples and every coefficient degree with cutoff at least that degree.",
+      "scope_and_credit": "Andrews and El Bachraoui give this exact assertion in the frozen source. The stated coefficient comparison keeps the source's full degree range.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "7c9fc9bc47013a96c8a0a787609329edb7f37a4318b85662a2842b9e5f56af6a",
+  "repository": "lean4human/L4H-20270101-111616-69FF-TripodOrdinaryDefinition",
+  "reviewer_operation": "site-review-iDp5eZTZ3J8FjjXa7Kbg9wj1VC-Q2zqVlr3VljXQ914",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The assigned source proposition concerns all eight sign tuples and every coefficient degree with cutoff at least that degree. The ordinary signed series coefficient is unchanged by truncation above the requested degree. The leading degree is the sum of the two side indices. A constant term can come only from the index pair whose entries are both zero. The Lean clause preserves those restrictions and makes the corresponding assertion on integer coefficients.",
+  "source_digest": "32b37781aa1e4b2129f969a9a816b1c66a48003217ff20e6a0280917deb9db71",
+  "target_id": "proposition"
+}

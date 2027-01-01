@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "df437a84ee232b10416a36037b11d4461e8a84a08aac2e7182f63bc7afff7e35",
-      "source": {
-        "revision": "c2a6914714e78326e0daa6c5a0eb5f5a18d9b57f",
-        "path": "README.md",
-        "sha256": "32b37781aa1e4b2129f969a9a816b1c66a48003217ff20e6a0280917deb9db71",
-        "authors": [
-          "George E. Andrews",
-          "Mohamed El Bachraoui"
-        ],
-        "locator": "Section 3, page 8, equation (3.1)",
-        "prior_credit": "This statement is due to George E. Andrews and Mohamed El Bachraoui."
-      },
       "reading": {
         "en": {
           "statement": "For each choice of signs, every coefficient of the ordinary signed tripod series is well defined by equation (3.1), and increasing the truncation beyond that coefficient's degree leaves it unchanged.",
@@ -36,7 +23,44 @@
           "title": "普通带符号三叉分拆级数",
           "value": "核验该带符号级数的逐项定义及其有限表示。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The leading degree is the sum of the two branch indices. Geometric factors with an exponent above the coefficient degree contribute only their constant term. This supplies the finite degree interpretation used by each ordinary-series target.",
+        "correspondence": {
+          "conclusion": "For each choice of signs, every coefficient of the ordinary signed tripod series is well defined by equation (3.1), and increasing the truncation beyond that coefficient's degree leaves it unchanged.",
+          "correspondence": "The leading degree is the sum of the two branch indices. Geometric factors with an exponent above the coefficient degree contribute only their constant term. This supplies the finite degree interpretation used by each ordinary-series target.",
+          "definitions": "Use formal series over the integers, with $(u;q)_r=\\prod_{j=0}^{r-1}(1-uq^j)$ and the coefficientwise infinite version. All signs are in $\\{1,-1\\}$. The ordinary family is $F_{a,b,c}=\\sum_{m,n\\ge0}q^{m+n}/((aq;q)_m(bq;q)_n(cq^{m+n+1};q)_\\infty)$. The even and mixed families are obtained by replacing the denominator in this expression by $(aq^2;q^2)_m(bq^2;q^2)_n(cq^{2m+2n+1};q^2)_\\infty$ and the numerator by $q^{2m+2n}$ and $q^{m+2n}$, respectively.",
+          "hypotheses": "All degrees and summation indices are natural numbers. Signs are positive or negative one. Coefficients are integers.",
+          "reviewer": "site-review-iDp5eZTZ3J8FjjXa7Kbg9wj1VC-Q2zqVlr3VljXQ914",
+          "scope": "All quantifiers in the source passage are preserved, including lower bounds on degrees and parity restrictions.",
+          "source_statement": "For each choice of signs, every coefficient of the ordinary signed tripod series is well defined by equation (3.1), and increasing the truncation beyond that coefficient's degree leaves it unchanged."
+        },
+        "dependencies": "The target imports Mathlib's integer formal power series. All infinite source expressions are read at each coefficient degree by a finite sum and product.",
+        "domains": "All degrees and summation indices are natural numbers. Signs are positive or negative one. Coefficients are integers.",
+        "evidence": {
+          "audit_sha256": "4e38df64085d149eab7c93edaa5e7718db06ad2cea8301fc82f51b8a0c9d753d",
+          "owner_pull_request": 1,
+          "proposal_sha256": "7c9fc9bc47013a96c8a0a787609329edb7f37a4318b85662a2842b9e5f56af6a"
+        },
+        "nonvacuity": "The constant coefficient of each of the three signed families is one. The stated finite computations reproduce the first eight coefficients.",
+        "preparer": "site-publication-c2a6914714e78326e0daa6c5a0eb5f5a18d9b57f",
+        "reviewer": "site-review-iDp5eZTZ3J8FjjXa7Kbg9wj1VC-Q2zqVlr3VljXQ914",
+        "source_sha256": "32b37781aa1e4b2129f969a9a816b1c66a48003217ff20e6a0280917deb9db71",
+        "target_digest": "df437a84ee232b10416a36037b11d4461e8a84a08aac2e7182f63bc7afff7e35"
+      },
+      "source": {
+        "authors": [
+          "George E. Andrews",
+          "Mohamed El Bachraoui"
+        ],
+        "locator": "Section 3, page 8, equation (3.1)",
+        "path": "README.md",
+        "prior_credit": "This statement is due to George E. Andrews and Mohamed El Bachraoui.",
+        "revision": "c2a6914714e78326e0daa6c5a0eb5f5a18d9b57f",
+        "sha256": "32b37781aa1e4b2129f969a9a816b1c66a48003217ff20e6a0280917deb9db71"
+      },
+      "state": "ready",
+      "target_digest": "df437a84ee232b10416a36037b11d4461e8a84a08aac2e7182f63bc7afff7e35"
     }
   }
 }
